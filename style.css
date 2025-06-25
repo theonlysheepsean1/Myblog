@@ -10,8 +10,15 @@
 
 body {
     font-family: "Ancizar Serif", serif;
+    opacity: 0;
+    transition: opacity 1s ease;
 }
 
+
+body.fade-in {
+    opacity: 1;
+}
+  
 html {
     scroll-behavior: smooth; 
 }
@@ -24,6 +31,98 @@ p {
 
 a, .btn {
     transition: all 300ms ease;
+}
+
+/* PROFILE SECTION */
+#welcomePage {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: opacity 0.5s ease;
+    opacity: 1;
+    pointer-events: auto;
+  }
+  
+#welcomePage.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+  
+.background-pic { /*背景图片*/
+    position: absolute;
+    inset: 0;
+    background-image: url('/assets/background.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(0.7); /* 可选：让背景暗一点 */
+    z-index: 1;
+    filter: brightness(0.6) blur(3px);
+    transition: filter 0.5s ease;
+}
+
+#profile { /*个人信息*/
+    display: flex; /*弹性布局*/
+    justify-content: center; /*居中*/
+    gap: 5rem; /*间距*/
+    height: 80vh; /*高度*/
+    position: relative; 
+    z-index: 2; 
+    color: white; 
+    text-align: center;
+}
+
+.section__container {
+    display: flex;
+    flex-direction: column;      /* 竖直排列 */
+    align-items: center;         /* 水平居中对齐子元素 */
+}
+
+.section__pic-container {
+    display: flex;
+    justify-content: center;       /* 水平居中 */
+    align-items: flex-start;       /* 垂直靠上 */
+    padding-top: 20px;             /* 向下推点距离，调节图片偏上的程度 */
+    height: 300px;                 /* 你可以设容器高度，保证图片不会挤压 */
+    /* 如果你不想固定高度，可以用min-height */
+  }
+  
+.section__pic-container img {
+    width: 300px;                  /* 调节图片宽度 */
+    height: auto;                  /* 高度自动保持比例 */
+    object-fit: contain;           /* 保持图片完整不变形 */
+}
+
+.section__text {
+    align-self: center;        
+    text-align: center;        /* 文本居中 */
+    margin-top: -50px
+}
+
+.section__text p { /*文本*/
+    font-weight: 600; /*字体粗细*/
+    color: aqua;
+}
+
+.section__text__p1 { /*文本*/
+    text-align: center; /*居中*/
+    font-size: 1.75rem; /*字体大小*/
+}
+
+.section__text__p2 { /*文本*/
+    font-size: 1.75rem; /*字体大小*/
+    margin-bottom: 1rem; /*底部间距*/
+}
+
+.title { /*标题*/
+    font-size: 3rem; /*字体大小*/
+    text-align: center; /*居中*/
 }
 
 /* DESKTOP NAV */
@@ -158,59 +257,6 @@ section {
     display: flex;
 }
 
-/* PROFILE SECTION */
-
-#profile { /*个人信息*/
-    display: flex; /*弹性布局*/
-    justify-content: center; /*居中*/
-    gap: 5rem; /*间距*/
-    height: 80vh; /*高度*/
-}
-
-.section__pic-container {
-    display: flex;
-    height: 200px;
-    width: 200px;
-    margin: auto 0;
-}
-
-.section__text {
-    align-self: center;
-    text-align: center;
-}
-
-.section__text p { /*文本*/
-    font-weight: 600; /*字体粗细*/
-}
-
-.section__text__p1 { /*文本*/
-    text-align: center; /*居中*/
-}
-
-.section__text__p2 { /*文本*/
-    font-size: 1.75rem; /*字体大小*/
-    margin-bottom: 1rem; /*底部间距*/
-}
-
-.title { /*标题*/
-    font-size: 3rem; /*字体大小*/
-    text-align: center; /*居中*/
-}
-
-#socials-container { /*社交图标*/
-    display: flex; /*弹性布局*/
-    justify-content: center; /*居中*/
-    margin-top: 1rem; /*顶部间距*/
-    gap: 1rem; /*间距*/
-}
-
-/* ICONS */
-
-.icon { /*图标*/
-    cursor: pointer; /*光标*/
-    height: 2rem; /*高度*/
-}
-
 /* BUTTONS */
 
 .btn-container { /*按钮容器*/
@@ -220,35 +266,32 @@ section {
 }
 
 .btn { /*按钮*/
-    font-weight: 600; /*字体粗细*/
+    font-weight: 1000; /*字体粗细*/
     transition: all 300ms ease; /*过渡*/
     padding: 1rem; /*内边距*/
     width: 8rem; /*宽度*/
     border-radius: 2rem; /*圆角*/
 }
 
-.btn-color-1, .btn-color-2 { /*按钮颜色*/
-    border: rgb(53,53,53) 0.1rem solid; /*边框*/
+.btn-color { /*按钮颜色*/
+    border: rgb(255, 255, 255) 0.1rem solid; /*边框*/
+    color: white;
 }
 
-.btn-color-1:hover,.btn-color-2:hover {
+.btn-color:hover {
     cursor: pointer; /*光标*/
 }
 
-.btn-color-1,.btn-color-2:hover { /*按钮颜色*/
-    background: rgb(53,53,53); /*背景颜色*/
-    color: white; /*字体颜色*/
-}
-
-.btn-color-1:hover { /*按钮颜色*/
-    background: rgb(0,0,0); /*背景颜色*/
-}
-
-.btn-color-2 { /*按钮颜色*/
+.btn-color { /*按钮颜色*/
     background: none; /*背景颜色*/
 }
 
-.btn-color-2:hover { /*按钮颜色*/
+.btn-color:hover { /*按钮颜色*/
+    background: rgb(147, 248, 241); /*背景颜色*/
+    color: rgb(255, 255, 255); /*字体颜色*/
+}
+
+.btn-color:hover { /*按钮颜色*/
     border: rgb(255,255,255) 0.1rem solid; /*边框*/
 }
 

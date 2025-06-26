@@ -1,6 +1,12 @@
 /* GENERAL */
 
-@import url('https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&display=swap');
+@font-face {
+    font-family: 'Ancizar Serif';
+    src: url('/assets/AncizarSerif-VariableFont_wght.ttf') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
 
 * {
     margin:0;

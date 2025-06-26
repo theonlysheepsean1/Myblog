@@ -26,3 +26,5 @@ document.getElementById("backToWelcome").addEventListener("click", (e) => {
 document.addEventListener("DOMContentLoaded", () => {
     document.body.classList.add("fade-in");
   });
+
+  

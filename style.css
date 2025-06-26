@@ -70,7 +70,7 @@ a, .btn {
 #profile { /*个人信息*/
     display: flex; /*弹性布局*/
     justify-content: center; /*居中*/
-    gap: 5rem; /*间距*/
+    gap: 1rem; /*间距*/
     height: 80vh; /*高度*/
     position: relative; 
     z-index: 2; 
@@ -97,12 +97,34 @@ a, .btn {
     width: 300px;                  /* 调节图片宽度 */
     height: auto;                  /* 高度自动保持比例 */
     object-fit: contain;           /* 保持图片完整不变形 */
+    opacity: 0;
+    transform: scale(0.8);
+    filter: blur(5px);
+    animation: avatarShow 1.5s ease-out forwards, avatarFloat 3s ease-in-out infinite;
+    animation-delay: 0.5s;
+}
+
+@keyframes avatarShow {
+    to {
+      opacity: 1;
+      transform: scale(1);
+      filter: blur(0);
+    }
+  }
+  
+@keyframes avatarFloat {
+0%, 100% {
+    transform: translateY(0);
+}
+50% {
+    transform: translateY(-10px);
+}
 }
 
 .section__text {
     align-self: center;        
     text-align: center;        /* 文本居中 */
-    margin-top: -50px
+    margin-top: -100px
 }
 
 .section__text p { /*文本*/
@@ -117,12 +139,55 @@ a, .btn {
 
 .section__text__p2 { /*文本*/
     font-size: 1.75rem; /*字体大小*/
-    margin-bottom: 1rem; /*底部间距*/
+    margin-bottom: 3rem; /*底部间距*/
 }
 
 .title { /*标题*/
     font-size: 3rem; /*字体大小*/
     text-align: center; /*居中*/
+}
+
+
+/* BUTTONS */
+
+.btn-container { /*按钮容器*/
+    display: flex; /*弹性布局*/
+    justify-content: center; /*居中*/
+    gap: 1rem; /*间距*/
+}
+
+.btn { /*按钮*/
+    font-weight: 700; /*字体粗细*/
+    transition: all 300ms ease; /*过渡*/
+    padding: 1rem; /*内边距*/
+    width: 10rem; /*宽度*/
+    border-radius: 2rem; /*圆角*/
+}
+
+.btn-color { /*按钮颜色*/
+    border: rgb(255, 255, 255) 0.1rem solid; /*边框*/
+    color: white;
+}
+
+.btn-color:hover {
+    cursor: pointer; /*光标*/
+}
+
+.btn-color { /*按钮颜色*/
+    background: none; /*背景颜色*/
+}
+
+.btn-color:hover { /*按钮颜色*/
+    background: rgb(147, 248, 241); /*背景颜色*/
+    color: rgb(255, 255, 255); /*字体颜色*/
+}
+
+.btn-color:hover { /*按钮颜色*/
+    border: rgb(255,255,255) 0.1rem solid; /*边框*/
+}
+
+.btn-container { /*按钮容器*/
+    gap: 3rem; /*间距*/
 }
 
 /* DESKTOP NAV */
@@ -151,16 +216,17 @@ nav {
 }
 
 a {
-    color: black;
+    color: rgb(52, 229, 235);
     text-decoration: none;
     text-decoration-color: white; 
+    font-weight: 700;
 }
 
 a:hover {
-    color: grey;
+    color: rgb(163, 219, 219);
     text-decoration: underline;
     text-underline-offset: 1rem;
-    text-decoration-color: rgb(181,181,181);
+    text-decoration-color: rgb(163, 219, 219);
 }
 
 .logo {
@@ -257,47 +323,7 @@ section {
     display: flex;
 }
 
-/* BUTTONS */
 
-.btn-container { /*按钮容器*/
-    display: flex; /*弹性布局*/
-    justify-content: center; /*居中*/
-    gap: 1rem; /*间距*/
-}
-
-.btn { /*按钮*/
-    font-weight: 1000; /*字体粗细*/
-    transition: all 300ms ease; /*过渡*/
-    padding: 1rem; /*内边距*/
-    width: 8rem; /*宽度*/
-    border-radius: 2rem; /*圆角*/
-}
-
-.btn-color { /*按钮颜色*/
-    border: rgb(255, 255, 255) 0.1rem solid; /*边框*/
-    color: white;
-}
-
-.btn-color:hover {
-    cursor: pointer; /*光标*/
-}
-
-.btn-color { /*按钮颜色*/
-    background: none; /*背景颜色*/
-}
-
-.btn-color:hover { /*按钮颜色*/
-    background: rgb(147, 248, 241); /*背景颜色*/
-    color: rgb(255, 255, 255); /*字体颜色*/
-}
-
-.btn-color:hover { /*按钮颜色*/
-    border: rgb(255,255,255) 0.1rem solid; /*边框*/
-}
-
-.btn-container { /*按钮容器*/
-    gap: 1rem; /*间距*/
-}
 
 
 /* ABOUT SECTION */

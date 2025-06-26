@@ -357,9 +357,13 @@ section {
 
 /* ABOUT SECTION */
 
-#about { /*关于我*/
+#about {
+    width: 100vw; /* 让它占满整个视口宽度 */
+    padding: 4rem 2rem; /* 上下内边距避免太挤 */
+    background: linear-gradient(135deg, #caf0f8, #ade8f4);
     position: relative; /*相对定位*/
 }
+  
 
 .about-containers { /*关于我*/
     gap: 2rem; /*间距*/

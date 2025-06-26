@@ -93,3 +93,53 @@
 } 
 
 
+/* 默认大屏样式你已经有了 */
+
+/* 手机屏幕适配 */
+@media (max-width: 600px) {
+    #welcomePage {
+      flex-direction: column;      /* 垂直排列更适合手机 */
+      padding: 1rem;
+      height: auto;                /* 让高度适应内容 */
+      min-height: 100vh;           /* 保证至少撑满屏幕 */
+    }
+  
+    .section__pic-container {
+      height: 200px;               /* 图片高度缩小 */
+      width: 200px;                /* 图片宽度缩小 */
+      padding-top: 10px;           /* 适当减少上边距 */
+    }
+  
+    .section__pic-container img {
+      width: 100%;
+      height: auto;
+    }
+  
+    .section__text {
+      margin-top: 0;
+      padding: 0 1rem;
+    }
+  
+    .section__text__p1,
+    .section__text__p2 {
+      font-size: 1rem;            /* 字体适当缩小 */
+    }
+    
+    .title {
+      font-size: 1.5rem;          /* 字体适当缩小 */
+    }
+  
+    .btn-container {
+        display: flex; /*弹性布局*/
+        justify-content: center; /*居中*/
+        gap: 1rem; /*间距*/
+    }
+  
+    .btn {
+      width: 13rem;                 /* 按钮撑满宽度 */
+      font-size: 1rem;
+    }
+  }
+  
+
+

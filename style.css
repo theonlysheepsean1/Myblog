@@ -359,7 +359,7 @@ a:hover {
     display: flex;
     flex-direction: column;
     gap: 2rem; /* 子元素之间垂直间距 */
-    margin:0 20px 0 20px;
+    
 }
 
 .top-banner {

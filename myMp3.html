@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>myMp3 - theonlysheepsean</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 50px;
+      background-color: #f4f4f4;
+    }
+    button {
+      margin: 10px;
+      padding: 15px 30px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      background-color: #6c5ce7;
+      color: white;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #a29bfe;
+    }
+  </style>
+</head>
+<body>
+    <h1>点击播放音频 🎵</h1>
+
+    <button id="btn1" onclick="toggleAudio('audio1', 'btn1')">晴天 ▶️</button>
+    <button id="btn2" onclick="toggleAudio('audio2', 'btn2')">大笨钟 ▶️</button>
+    <button id="btn3" onclick="toggleAudio('audio3', 'btn3')">一路向北 ▶️</button>
+    
+  <!-- 音频标签 -->
+  <audio id="audio1" src="audio/1.mp3"></audio>
+  <audio id="audio2" src="audio/2.mp3"></audio>
+  <audio id="audio3" src="audio/3.mp3"></audio>
+
+  <script>
+    let currentAudio = null;
+    let currentButton = null;
+
+    function toggleAudio(audioId, buttonId) {
+      const audio = document.getElementById(audioId);
+      const button = document.getElementById(buttonId);
+
+      // 如果点击的是当前正在播放的音频，执行暂停
+      if (currentAudio === audio && !audio.paused) {
+        audio.pause();
+        button.textContent = button.textContent.replace("⏸️", "▶️");
+        currentAudio = null;
+        currentButton = null;
+        return;
+      }
+
+      // 如果之前有播放其他音频，先安全地暂停它
+      if (currentAudio && currentAudio !== audio) {
+        currentAudio.pause();
+        currentAudio.currentTime = 0;
+        if (currentButton) {
+          currentButton.textContent = currentButton.textContent.replace("暂停", "播放");
+        }
+      }
+
+      // 播放当前音频
+      audio.currentTime = 0; // 重置播放位置
+      audio.play().then(() => {
+        button.textContent = button.textContent.replace("▶️", "⏸️");
+        currentAudio = audio;
+        currentButton = button;
+      }).catch((error) => {
+        console.error("播放失败：", error);
+      });
+    }
+
+    // 自动处理播放完毕后的按钮状态
+    document.querySelectorAll("audio").forEach((audio, index) => {
+      audio.addEventListener("ended", () => {
+        const btn = document.getElementById("btn" + (index + 1));
+        btn.textContent = btn.textContent.replace("暂停", "播放");
+        if (currentAudio === audio) {
+          currentAudio = null;
+          currentButton = null;
+        }
+      });
+    });
+  </script>
+  
+
+</body>
+</html>

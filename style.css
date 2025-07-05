@@ -622,6 +622,14 @@ article .icon { /*图标*/
     height:2.5rem; /*高度*/
 }
 
+
+#musics { /*联系*/
+    display: flex; /*弹性布局*/
+    justify-content: center; /*居中*/
+    flex-direction: column; /*垂直布局*/
+    height: 70vh; /*高度*/
+}
+
 /* FOOTER SECTION */
 
 footer { /*底部*/

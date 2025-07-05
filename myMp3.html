@@ -27,7 +27,45 @@
     }
   </style>
 </head>
+
 <body>
+    <nav id="desktop-nav">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/profile-pic.webp" alt="logo" class="logo-img">
+                theonlysheepsean
+            </a>
+        </div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="about.html">🫧About</a></li>
+                <li><a href="blog.html">💡Blog</a></li>
+                <li><a href="project.html">📝Projects</a></li>
+                <li><a href="contacts.html">📲Contacts</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">
+            <a href="index.html"></a>
+            <img src="assets/profile-pic.webp" alt="logo" class="logo-img">
+            theonlysheepsean
+        </div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">🫧About</a></li>
+                <li><a href="blog.html" onclick="toggleMenu()">💡Blog</a></li>
+                <li><a href="project.html" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="contacts.html" onclick="toggleMenu()">Contacts</a></li>
+            </div>
+        </div>
+    </nav>
+
     <h1>点击播放音频 🎵</h1>
 
     <button id="btn1" onclick="toggleAudio('audio1', 'btn1')">晴天 ▶️</button>

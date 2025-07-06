@@ -1,145 +1,103 @@
 @media screen and (max-width: 1400px) {
     #profile {
-        height: 83vh;
-        margin-bottom: 6rem;
+      height: 83vh;
+      margin-bottom: 6rem;
     }
     .about-containers {
-        flex-wrap: wrap;
+      flex-wrap: wrap;
     }
-}
-
-@media screen and (max-width: 1200px) {
+    #contact,
+    #projects {
+      height: fit-content;
+    }
+  }
+  
+  @media screen and (max-width: 1200px) {
     #desktop-nav {
-        display: none !important;
+      display: none;
     }
     #hamburger-nav {
-        display: flex !important;
+      display: flex;
     }
     #experience,
     .experience-details-container {
-        margin-top: 2rem;
+      margin-top: 2rem;
     }
     #profile,
     .section-container {
-        display: block;
+      display: block;
     }
     .arrow {
-        display: none;
+      display: none;
     }
     section,
-   .section-container {
-        height: fit-content;
+    .section-container {
+      height: fit-content;
     }
     section {
-        margin: 0 5%;
+      margin: 0 5%;
     }
     .section__pic-container {
-        width: 275px;
-        height: 275px;
-        margin: 0 auto 2rem;
+      width: 275px;
+      height: 275px;
+      margin: 0 auto 2rem;
     }
     .about-containers {
-        margin-top: 0;
+      margin-top: 0;
     }
-}
-
-@media screen and (max-width: 600px) {
+  }
+  
+  @media screen and (max-width: 600px) {
     #contact,
-   footer {
-        height: 40vh;
+    footer {
+      height: 40vh;
     }
     #profile {
-        height: 83vh;
-        margin-bottom: 0;
+      height: 83vh;
+      margin-bottom: 0;
     }
     article {
-        font-size: 1rem;
+      font-size: 1rem;
+    }
+    footer nav {
+      height: fit-content;
+      margin-bottom: 2rem;
     }
     .about-containers,
     .contact-info-upper-container,
     .btn-container {
-        flex-wrap:wrap;
+      flex-wrap: wrap;
     }
-   .contact-info-container {
-        margin: 0;
+    .contact-info-container {
+      margin: 0;
     }
-   .contact-info-container p,
-   .nav-links li a {
-        font-size: 1rem;
-    }
-
-    .experience-sub-title {
-        font-size: 1.25rem;
-    }
-   .logo {
-        font-size: 1.5rem;
-    }
-
-  .section__pic-container {
-        width: auto;
-        height: 46vw;
-        justify-content: center;
-    }
-   .section__text__p2 {
-        font-size: 1.25rem;
-    }
-   .title {
-        font-size: 2rem;
-    }
-   .text-container {
-        text-align: justify;
-   }
-   
-} 
-
-
-/* 默认大屏样式你已经有了 */
-
-/* 手机屏幕适配 */
-@media (max-width: 600px) {
-    #welcomePage {
-      flex-direction: column;      /* 垂直排列更适合手机 */
-      padding: 1rem;
-      height: auto;                /* 让高度适应内容 */
-      min-height: 100vh;           /* 保证至少撑满屏幕 */
-    }
-  
-    .section__pic-container {
-      height: 200px;               /* 图片高度缩小 */
-      width: 200px;                /* 图片宽度缩小 */
-      padding-top: 10px;           /* 适当减少上边距 */
-    }
-  
-    .section__pic-container img {
-      width: 100%;
-      height: auto;
-    }
-  
-    .section__text {
-      margin-top: 0;
-      padding: 0 1rem;
-    }
-  
-    .section__text__p1,
-    .section__text__p2 {
-      font-size: 1rem;            /* 字体适当缩小 */
-    }
-    
-    .title {
-      font-size: 1.5rem;          /* 字体适当缩小 */
-    }
-  
-    .btn-container {
-        display: flex; /*弹性布局*/
-        justify-content: center; /*居中*/
-        gap: 1rem; /*间距*/
-    }
-  
-    .btn {
-      width: 13rem;                 /* 按钮撑满宽度 */
+    .contact-info-container p,
+    .nav-links li a {
       font-size: 1rem;
     }
+    .experience-sub-title {
+      font-size: 1.25rem;
+    }
+    .logo {
+      font-size: 1.5rem;
+    }
+    .nav-links {
+      flex-direction: column;
+      gap: 0.5rem;
+      text-align: center;
+    }
+    .section__pic-container {
+      width: auto;
+      height: 46vw;
+      justify-content: center;
+    }
+    .section__text__p2 {
+      font-size: 1.25rem;
+    }
+    .title {
+      font-size: 2rem;
+    }
+    .text-container {
+      text-align: justify;
+    }
   }
-  
-
-

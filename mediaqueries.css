@@ -1,30 +1,33 @@
-@media screen and (max-width: 1400px) {
-    .about-layout {
-      /* 你想调整高度或者margin的话 */
-      /* 例如 */
-      /* height: 83vh; */
-      /* margin-bottom: 6rem; */
-    }
+/* 默认样式 */
+#desktop-nav {
+    display: flex;
+  }
+  #hamburger-nav {
+    display: none;
+  }
+  
+  /* 1400px 布局调整 */
+  @media screen and (max-width: 1400px) {
     .bottom-content {
       display: flex;
-      flex-wrap: wrap; /* 让左右块换行 */
+      flex-wrap: wrap;
     }
     .left-wide {
-      flex: 2 1 60%; /* 宽块占比更大 */
+      flex: 2 1 60%;
     }
     .right-narrow {
-      flex: 1 1 35%; /* 窄块稍小 */
+      flex: 1 1 35%;
     }
   }
   
+  /* 1200px 切换导航 + 堆叠布局 */
   @media screen and (max-width: 1200px) {
     #desktop-nav {
-      display: none !important;
+      display: none;
     }
     #hamburger-nav {
-      display: flex !important;
+      display: flex;
     }
-    /* 如果你想左右块堆叠显示 */
     .bottom-content {
       flex-direction: column;
     }
@@ -32,7 +35,6 @@
       width: 100%;
       margin-bottom: 1rem;
     }
-    /* 调整图片容器大小，如果你用到类似的 */
     .section__pic-container {
       width: 275px;
       height: 275px;
@@ -40,31 +42,25 @@
     }
   }
   
+  /* 600px 移动端优化 */
   @media screen and (max-width: 600px) {
-    /* 更小屏幕，文字和按钮换行，字体大小调整 */
-    .bottom-content {
-      flex-direction: column;
-    }
-    .left-wide, .right-narrow {
-      width: 100%;
-    }
     article {
       font-size: 1rem;
     }
-    /* 文字对齐调整 */
     .text-container {
       text-align: justify;
     }
-    /* 如果你想让导航链接纵向排列 */
     .nav-links {
       flex-direction: column;
       gap: 0.5rem;
       text-align: center;
     }
-    /* 头像尺寸调整 */
     .logo-img {
-      width: 40px; /* 或按需调整 */
+      width: 40px;
       height: 40px;
     }
+    .section__pic-container {
+      width: 200px;
+      height: 200px;
+    }
   }
-  

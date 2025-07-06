@@ -19,10 +19,10 @@
   
   @media screen and (max-width: 1200px) {
     #desktop-nav {
-      display: none;
+      display: none !important;
     }
     #hamburger-nav {
-      display: flex;
+      display: flex !important;
     }
     /* 如果你想左右块堆叠显示 */
     .bottom-content {

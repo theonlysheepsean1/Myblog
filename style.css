@@ -43,7 +43,7 @@ a, .btn {
     transition: all 300ms ease;
 }
 
-/* PROFILE SECTION */
+/* WelcomePage SECTION */
 #welcomePage {
     position: fixed;
     top: 0; left: 0;
@@ -220,7 +220,7 @@ nav {
     background-color: white; /* 背景色，否则透明时会透过去 */
     justify-content: space-around;
     align-items: center;
-    display: flex;           /* 别忘了这句，让 justify/align 生效 */
+    /* display: flex;           别忘了这句，让 justify/align 生效 */
     height: 6vh;
     border-bottom: 1px solid #eee; /* 可选：加底部细线让导航有“悬浮感” */
 }

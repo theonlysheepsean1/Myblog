@@ -1,14 +1,19 @@
 @media screen and (max-width: 1400px) {
-    #profile {
-      height: 83vh;
-      margin-bottom: 6rem;
+    .about-layout {
+      /* 你想调整高度或者margin的话 */
+      /* 例如 */
+      /* height: 83vh; */
+      /* margin-bottom: 6rem; */
     }
-    .about-containers {
-      flex-wrap: wrap;
+    .bottom-content {
+      display: flex;
+      flex-wrap: wrap; /* 让左右块换行 */
     }
-    #contact,
-    #projects {
-      height: fit-content;
+    .left-wide {
+      flex: 2 1 60%; /* 宽块占比更大 */
+    }
+    .right-narrow {
+      flex: 1 1 35%; /* 窄块稍小 */
     }
   }
   
@@ -19,85 +24,47 @@
     #hamburger-nav {
       display: flex;
     }
-    #experience,
-    .experience-details-container {
-      margin-top: 2rem;
+    /* 如果你想左右块堆叠显示 */
+    .bottom-content {
+      flex-direction: column;
     }
-    #profile,
-    .section-container {
-      display: block;
+    .left-wide, .right-narrow {
+      width: 100%;
+      margin-bottom: 1rem;
     }
-    .arrow {
-      display: none;
-    }
-    section,
-    .section-container {
-      height: fit-content;
-    }
-    section {
-      margin: 0 5%;
-    }
+    /* 调整图片容器大小，如果你用到类似的 */
     .section__pic-container {
       width: 275px;
       height: 275px;
       margin: 0 auto 2rem;
     }
-    .about-containers {
-      margin-top: 0;
-    }
   }
   
   @media screen and (max-width: 600px) {
-    #contact,
-    footer {
-      height: 40vh;
+    /* 更小屏幕，文字和按钮换行，字体大小调整 */
+    .bottom-content {
+      flex-direction: column;
     }
-    #profile {
-      height: 83vh;
-      margin-bottom: 0;
+    .left-wide, .right-narrow {
+      width: 100%;
     }
     article {
       font-size: 1rem;
     }
-    footer nav {
-      height: fit-content;
-      margin-bottom: 2rem;
+    /* 文字对齐调整 */
+    .text-container {
+      text-align: justify;
     }
-    .about-containers,
-    .contact-info-upper-container,
-    .btn-container {
-      flex-wrap: wrap;
-    }
-    .contact-info-container {
-      margin: 0;
-    }
-    .contact-info-container p,
-    .nav-links li a {
-      font-size: 1rem;
-    }
-    .experience-sub-title {
-      font-size: 1.25rem;
-    }
-    .logo {
-      font-size: 1.5rem;
-    }
+    /* 如果你想让导航链接纵向排列 */
     .nav-links {
       flex-direction: column;
       gap: 0.5rem;
       text-align: center;
     }
-    .section__pic-container {
-      width: auto;
-      height: 46vw;
-      justify-content: center;
-    }
-    .section__text__p2 {
-      font-size: 1.25rem;
-    }
-    .title {
-      font-size: 2rem;
-    }
-    .text-container {
-      text-align: justify;
+    /* 头像尺寸调整 */
+    .logo-img {
+      width: 40px; /* 或按需调整 */
+      height: 40px;
     }
   }
+  

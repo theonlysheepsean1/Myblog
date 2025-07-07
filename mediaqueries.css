@@ -33,7 +33,6 @@
     }
     .left-wide, .right-narrow {
       width: 100%;
-      max-width: 800px; /* 控制内容区域宽度 */
       margin-bottom: 1rem;
     }
     .section__pic-container {

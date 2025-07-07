@@ -304,6 +304,7 @@ a:hover {
     overflow: hidden; /*溢出*/
     transition: all 0.3 ease-in-out;
     border-radius: 12px;
+    border:1px solid rgb(163, 219, 219);
 }
 
 .menu-links a{

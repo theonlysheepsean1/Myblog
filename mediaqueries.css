@@ -34,6 +34,7 @@
     .left-wide, .right-narrow {
       width: 100%;
       margin-bottom: 1rem;
+      margin: 0 auto 1rem;
     }
     .section__pic-container {
       width: 275px;

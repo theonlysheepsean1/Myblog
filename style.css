@@ -299,7 +299,7 @@ a:hover {
     top: 100%;
     right: 0; 
     background-color: #f9fbfd;
-    width: 100px; /*宽度*/
+    width: 150px; /*宽度*/
     max-height: 0; /*高度*/
     overflow: hidden; /*溢出*/
     transition: all 0.3 ease-in-out;

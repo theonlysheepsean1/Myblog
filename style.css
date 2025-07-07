@@ -320,6 +320,7 @@ a:hover {
 
 .menu-links li {
     list-style: none; /*去掉列表样式*/ 
+    border-bottom: 1px solid #eee;
 }
 
 .menu-links.open { /*打开菜单*/

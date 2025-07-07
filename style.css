@@ -309,7 +309,7 @@ a:hover {
     display: block; /*块级元素*/
     padding: 10px;
     text-align: center; /*居中*/
-    font-size: 1.5rem; /*字体大小*/
+    font-size: 1rem; /*字体大小*/
     color: black;
     text-decoration: none;
     transition: all 0.3 ease-in-out;
@@ -320,7 +320,7 @@ a:hover {
 }
 
 .menu-links.open { /*打开菜单*/
-    max-height: 300px; /*高度*/
+    max-height: 400px; /*高度*/
 }
 
 .hamburger-icon.open span:first-child { /*打开菜单*/

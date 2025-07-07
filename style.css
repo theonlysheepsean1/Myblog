@@ -362,8 +362,9 @@ a:hover {
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    gap: 2rem; /* 子元素之间垂直间距 */
-    
+    gap: 2rem;
+    max-width: 1200px; /* 新增：限制最大宽度（可选） */
+    margin: 0 auto; /* 新增：容器自身居中 */
 }
 
 .top-banner {
@@ -384,6 +385,7 @@ a:hover {
     align-items: stretch;
 }
 
+/* 左边宽条 */
 .left-wide {
     flex: 2;
     background-color: #f9fbfd;
@@ -393,6 +395,7 @@ a:hover {
     cursor: default;
 }
 
+/* 右边窄条 */
 .right-narrow {
     flex: 1;
     background-color: #eef8f9;
@@ -402,7 +405,7 @@ a:hover {
     cursor: default;
 }
 
-/* carousel */
+/* 滚轮 */
 .tech-slider-wrapper {
     max-width: 500px;
     margin: 0;

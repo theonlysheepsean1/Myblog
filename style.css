@@ -298,8 +298,8 @@ a:hover {
     position: absolute;
     top: 100%;
     right: 0; 
-    background-color: white;
-    width: fit-content; /*宽度*/
+    background-color: #f9fbfd;
+    width: 10px; /*宽度*/
     max-height: 0; /*高度*/
     overflow: hidden; /*溢出*/
     transition: all 0.3 ease-in-out;

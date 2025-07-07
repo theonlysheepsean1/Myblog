@@ -299,7 +299,7 @@ a:hover {
     top: 100%;
     right: 0; 
     background-color: #f9fbfd;
-    width: 170px; /*宽度*/
+    width: 150px; /*宽度*/
     max-height: 0; /*高度*/
     overflow: hidden; /*溢出*/
     transition: all 0.3 ease-in-out;
@@ -311,7 +311,7 @@ a:hover {
     display: block; /*块级元素*/
     padding: 10px;
     text-align: center; /*居中*/
-    font-size: 2rem; /*字体大小*/
+    font-size: 1.5rem; /*字体大小*/
     color: black;
     text-decoration: none;
     transition: all 0.3 ease-in-out;

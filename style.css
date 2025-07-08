@@ -643,7 +643,7 @@ article .icon { /*图标*/
     gap: 12px;
     position: absolute;
     top: 100px;
-    right: 50px;
+    left: 50px;
   }
   
   .music-img {

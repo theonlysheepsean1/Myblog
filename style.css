@@ -636,6 +636,30 @@ article .icon { /*图标*/
     flex-direction: column; /*垂直布局*/
     height: 70vh; /*高度*/
 }
+  
+.player-container {
+background-color: rgba(255, 255, 255, 0.8);
+border-radius: 20px;
+padding: 30px 40px;
+text-align: center;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+.controls button {
+font-size: 24px;
+margin: 0 10px;
+padding: 10px 15px;
+border: none;
+background: #eee;
+border-radius: 10px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.controls button:hover {
+background: #ccc;
+}
+  
 
 /* FOOTER SECTION */
 

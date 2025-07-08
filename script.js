@@ -16,8 +16,8 @@ const title = document.getElementById("title");
 const playBtn = document.querySelector('button[onclick="togglePlay()"]');
 
 const songs = [
-  { name: "2.mp3", title: "Rain in the Memory" },
-  { name: "1.mp3", title: "Moonlight Spark" }
+  { name: "1.mp3", title: "晴天" },
+  { name: "2.mp3", title: "大笨钟" }
 ];
 
 let index = 0;

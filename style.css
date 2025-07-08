@@ -673,7 +673,7 @@ article .icon { /*图标*/
     padding: 8px 10px;
     border: none;
     background: #eee;
-    border-radius: 50%;
+    border-radius: 20%;
     cursor: pointer;
     transition: background 0.3s;
   }

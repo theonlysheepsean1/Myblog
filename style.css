@@ -635,30 +635,37 @@ article .icon { /*图标*/
     justify-content: center; /*居中*/
     flex-direction: column; /*垂直布局*/
     height: 70vh; /*高度*/
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
+
+  .player-container {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    padding: 30px 40px;
+    text-align: center;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  }
   
-.player-container {
-background-color: rgba(255, 255, 255, 0.8);
-border-radius: 20px;
-padding: 30px 40px;
-text-align: center;
-box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-}
-
-.controls button {
-font-size: 24px;
-margin: 0 10px;
-padding: 10px 15px;
-border: none;
-background: #eee;
-border-radius: 10px;
-cursor: pointer;
-transition: 0.3s;
-}
-
-.controls button:hover {
-background: #ccc;
-}
+  .controls button {
+    font-size: 24px;
+    margin: 0 10px;
+    padding: 10px 15px;
+    border: none;
+    background: #eee;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .controls button:hover {
+    background: #ccc;
+  }
   
 
 /* FOOTER SECTION */

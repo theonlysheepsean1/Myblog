@@ -630,49 +630,58 @@ article .icon { /*图标*/
 }
 
 /* MP3 */
-#musics { /*联系*/
-    width: 300px;
-    height: 400px;
-    background: #f2f2f2;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+#musics {
+    width: 260px;
+    background: #fdfdfd;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
     display: flex;
-    flex-direction: column; /* 💡 加这一句就竖着排了！ */
+    flex-direction: column;
     align-items: center;
-    justify-content: space-around;
+    padding: 16px;
     font-family: "Segoe UI", sans-serif;
-    padding: 10px;
-}
-
-.music-img{
+    gap: 12px;
+  }
+  
+  .music-img {
     width: 200px;
     height: 200px;
-}
-
-.player-container {
-background-color: rgba(255, 255, 255, 0.8);
-border-radius: 20px;
-padding: 30px 40px;
-text-align: center;
-box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-width: 200px;
-height: 50px;
-}
-
-.controls button {
-font-size: 20px;
-margin: 0 10px;
-padding: 10px 15px;
-border: none;
-background: #eee;
-border-radius: 10px;
-cursor: pointer;
-transition: 0.3s;
-}
-
-.controls button:hover {
-background: #ccc;
-}
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .player-container {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .player-container h2 {
+    font-size: 16px;
+    margin: 8px 0;
+    color: #333;
+  }
+  
+  .controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+  }
+  
+  .controls button {
+    font-size: 16px;
+    padding: 8px 10px;
+    border: none;
+    background: #eee;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .controls button:hover {
+    background: #ccc;
+  }
+  
   
 
 /* FOOTER SECTION */

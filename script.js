@@ -13,42 +13,52 @@ document.addEventListener("DOMContentLoaded", () => {
 //music
 const audio = document.getElementById("audio");
 const title = document.getElementById("title");
+const playBtn = document.querySelector('button[onclick="togglePlay()"]');
 
 const songs = [
-  { name: "song1.mp3", title: "The First Light" },
-  { name: "song2.mp3", title: "Rain in the Memory" }
+  { name: "2.mp3", title: "Rain in the Memory" },
+  { name: "1.mp3", title: "Moonlight Spark" }
 ];
 
 let index = 0;
 
+// 初始化加载歌曲
 function loadSong(i) {
-  audio.src = `music/${songs[i].name}`;
+  audio.src = `audio/${songs[i].name}`;
   title.textContent = songs[i].title;
+  playBtn.textContent = "▶️"; // 每次切歌后重置图标
 }
 
+// 播放 / 暂停
 function togglePlay() {
-    const btn = document.querySelector('button[onclick="togglePlay()"]');
-    
-    if (audio.paused) {
-      audio.play();
-      btn.textContent = "⏸️";  // 播放时显示暂停图标
-    } else {
-      audio.pause();
-      btn.textContent = "▶️";  // 暂停时显示播放图标
-    }
+  if (audio.paused) {
+    audio.play();
+    playBtn.textContent = "⏸️";
+  } else {
+    audio.pause();
+    playBtn.textContent = "▶️";
   }
-  
+}
 
+// 上一首
 function prevSong() {
   index = (index - 1 + songs.length) % songs.length;
   loadSong(index);
   audio.play();
+  playBtn.textContent = "⏸️"; // 播放状态
 }
 
+// 下一首
 function nextSong() {
   index = (index + 1) % songs.length;
   loadSong(index);
   audio.play();
+  playBtn.textContent = "⏸️"; // 播放状态
 }
 
-loadSong(index);
+// 当播放结束时，图标切回 ▶️
+audio.addEventListener("ended", () => {
+  playBtn.textContent = "▶️";
+});
+
+loadSong(index); // 页面加载时调用

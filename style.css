@@ -641,6 +641,9 @@ article .icon { /*图标*/
     padding: 16px;
     font-family: "Segoe UI", sans-serif;
     gap: 12px;
+    position: absolute;
+    top: 100px;
+    right: 50px;
   }
   
   .music-img {

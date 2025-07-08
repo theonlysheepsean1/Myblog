@@ -631,7 +631,7 @@ article .icon { /*图标*/
 
 /* MP3 */
 #musics { /*联系*/
-    width: 400px;
+    width: 300px;
     height: 400px;
     background: #f2f2f2;
     border-radius: 12px;
@@ -645,8 +645,8 @@ article .icon { /*图标*/
 }
 
 .music-img{
-    width: 300px;
-    height: 300px;
+    width: 200px;
+    height: 200px;
 }
 
 .player-container {
@@ -655,12 +655,12 @@ border-radius: 20px;
 padding: 30px 40px;
 text-align: center;
 box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-width: 300px;
-height: 70px;
+width: 200px;
+height: 50px;
 }
 
 .controls button {
-font-size: 25px;
+font-size: 20px;
 margin: 0 10px;
 padding: 10px 15px;
 border: none;

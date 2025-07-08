@@ -632,13 +632,14 @@ article .icon { /*图标*/
 /* MP3 */
 #musics { /*联系*/
     width: 400px;
-    height: 600px;
+    height: 400px;
     background: #f2f2f2;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     display: flex;
     flex-direction: column; /* 💡 加这一句就竖着排了！ */
     align-items: center;
+    justify-content: space-around;
     font-family: "Segoe UI", sans-serif;
     padding: 10px;
 }
@@ -648,30 +649,30 @@ article .icon { /*图标*/
     height: 300px;
 }
 
-  .player-container {
-    background-color: rgba(255, 255, 255, 0.8);
-    border-radius: 20px;
-    padding: 30px 40px;
-    text-align: center;
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-    width: 300px;
-    height: 100px;
-  }
-  
-  .controls button {
-    font-size: 25px;
-    margin: 0 10px;
-    padding: 10px 15px;
-    border: none;
-    background: #eee;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: 0.3s;
-  }
-  
-  .controls button:hover {
-    background: #ccc;
-  }
+.player-container {
+background-color: rgba(255, 255, 255, 0.8);
+border-radius: 20px;
+padding: 30px 40px;
+text-align: center;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+width: 300px;
+height: 70px;
+}
+
+.controls button {
+font-size: 25px;
+margin: 0 10px;
+padding: 10px 15px;
+border: none;
+background: #eee;
+border-radius: 10px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.controls button:hover {
+background: #ccc;
+}
   
 
 /* FOOTER SECTION */

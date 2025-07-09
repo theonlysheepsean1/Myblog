@@ -10,28 +10,23 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.classList.add("fade-in");
   });
 
-/*****music*****/
+//music
+const audio = document.getElementById("audio");
+const title = document.getElementById("title");
+const playBtn = document.querySelector('button[onclick="togglePlay()"]');
+
 const songs = [
-  { name: "1.mp3", title: "晴天", pic:"assets/musicback1.webp" },
-  { name: "2.mp3", title: "大笨钟", pic:"assets/musicback1.webp" }
+  { name: "1.mp3", title: "晴天" },
+  { name: "2.mp3", title: "大笨钟" }
 ];
 
 let index = 0;
 
 // 初始化加载歌曲
-const audio = document.getElementById("audio");
-const title = document.getElementById("title");
-const cover = document.getElementById("cover");
-const playBtn = document.getElementById("playBtn");
-const nextBtn = document.getElementById("nextBtn");
-
-// 加载歌曲信息
 function loadSong(i) {
-  const song = songs[i];
-  audio.src = `audio/${song.name}`;
-  title.textContent = song.title;
-  cover.src = song.pic;
-  playBtn.textContent = "▶️"; // 切歌后重置播放按钮
+  audio.src = `audio/${songs[i].name}`;
+  title.textContent = songs[i].title;
+  playBtn.textContent = "▶️"; // 每次切歌后重置图标
 }
 
 // 播放 / 暂停

@@ -639,53 +639,52 @@ article .icon { /*图标*/
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 16px;
+    padding: 30px;
     font-family: "Segoe UI", sans-serif;
     gap: 12px;
     position: absolute;
     top: 100px;
     left: 50px;
-  }
-  
-  .music-img {
-    width: 200px;
-    height: 200px;
-    border-radius: 12px;
-    object-fit: cover;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    padding-top: 12px;
-  }
-  
-  .player-container {
-    width: 100%;
-    text-align: center;
-  }
-  
-  .player-container h2 {
-    font-size: 16px;
-    margin: 8px 0;
-    color: #333;
-  }
-  
-  .controls {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-  }
-  
-  .controls button {
-    font-size: 16px;
-    padding: 8px 10px;
-    border: none;
-    background: #eee;
-    border-radius: 20%;
-    cursor: pointer;
-    transition: background 0.3s;
-  }
-  
-  .controls button:hover {
-    background: #ccc;
-  }
+}
+
+.music-img {
+width: 200px;
+height: 200px;
+object-fit: cover;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+padding-top: 12px;
+}
+
+.player-container {
+width: 100%;
+text-align: center;
+}
+
+.player-container h2 {
+font-size: 16px;
+margin: 8px 0;
+color: #333;
+}
+
+.controls {
+display: flex;
+justify-content: center;
+gap: 12px;
+}
+
+.controls button {
+font-size: 16px;
+padding: 8px 10px;
+border: none;
+background: #eee;
+border-radius: 20%;
+cursor: pointer;
+transition: background 0.3s;
+}
+
+.controls button:hover {
+background: #ccc;
+}
   
   
 

@@ -653,6 +653,7 @@ article .icon { /*图标*/
     border-radius: 12px;
     object-fit: cover;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding-top: 12px;
   }
   
   .player-container {

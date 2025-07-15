@@ -459,6 +459,7 @@ a:hover {
     display: flex;
     gap: 32px;
     flex-wrap: wrap;
+    flex-direction: column;
   }
   
   /* 左边：文章卡片网格 */

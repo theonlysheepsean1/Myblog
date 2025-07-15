@@ -10,47 +10,16 @@
     <link rel="stylesheet" href="mediaqueries.css">
 </head>
 <body>
-    <nav id="desktop-nav">
-        <div class="logo">
-            <a href="index.html">
-                <img src="assets/profile-pic.webp" alt="logo" class="logo-img">
-                theonlysheepsean
-            </a>
-        </div>
-        <div>
-            <ul class="nav-links">
-                <li><a href="about.html">🫧About</a></li>
-                <li><a href="blog.html">💡Blog</a></li>
-                <li><a href="project.html">📝Projects</a></li>
-                <li><a href="myMp3.html">🎶MyMP3</a></li>
-                <li><a href="contacts.html">📲Contacts</a></li>
-            </ul>
-        </div>
-    </nav>
-    <nav id="hamburger-nav">
-        <div class="logo">
-            <a href="index.html">
-            <img src="assets/profile-pic.webp" alt="logo" class="logo-img">
-            theonlysheepsean
-            </a>
-        </div>
-        <div class="hamburger-menu">
-            <div class="hamburger-icon" onclick="toggleMenu()">
-                <span></span>
-                <span></span>
-                <span></span>
+    <section id="Blog" class="section__container">
+        <h1 class="title">📚 My Blog</h1>
+        <div class="blog-container">
+            <div class="blog-list" id="blog-list">
+                <!-- 会自动生成按钮 -->
             </div>
-            <div class="menu-links">
-                <li><a href="about.html" onclick="toggleMenu()">🫧About</a></li>
-                <li><a href="blog.html" onclick="toggleMenu()">💡Blog</a></li>
-                <li><a href="project.html" onclick="toggleMenu()">📝Projects</a></li>
-                <li><a href="myMp3.html" onclick="toggleMenu()">🎶MyMP3</a></li>
-                <li><a href="contacts.html" onclick="toggleMenu()">📲Contacts</a></li>
+            <div class="blog-content" id="post-content">
+                <p style="color: gray;">点击左侧的博客标题来加载内容～</p>
             </div>
         </div>
-    </nav>
-
-    <section id="Blog">
     </section>
 
     <footer>
@@ -58,5 +27,8 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="scripts/markdownLoader.js"></script>
+
 </body>
 </html>

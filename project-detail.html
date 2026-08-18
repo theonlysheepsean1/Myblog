@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Contacts - theonlysheepsean</title>
+    <title>项目 - theonlysheepsean</title>
     <link rel="icon" href="assets/profile-pic.webp" type="image/x-icon" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -19,11 +19,9 @@
         </div>
         <div>
             <ul class="nav-links">
-                <li><a href="about.html">🫧About</a></li>
-                <li><a href="blog.html">💡Blog</a></li>
-                <li><a href="project.html">📝Projects</a></li>
-                <li><a href="myMp3.html">🎶MyMP3</a></li>
-                <li><a href="contacts.html">📲Contacts</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="project.html" class="active">项目</a></li>
+                <li><a href="blog.html">文章</a></li>
             </ul>
         </div>
     </nav>
@@ -41,17 +39,16 @@
                 <span></span>
             </div>
             <div class="menu-links">
-                <li><a href="about.html" onclick="toggleMenu()">🫧About</a></li>
-                <li><a href="blog.html" onclick="toggleMenu()">💡Blog</a></li>
-                <li><a href="project.html" onclick="toggleMenu()">📝Projects</a></li>
-                <li><a href="myMp3.html" onclick="toggleMenu()">🎶MyMP3</a></li>
-                <li><a href="contacts.html" onclick="toggleMenu()">📲Contacts</a></li>
+                <li><a href="about.html" onclick="toggleMenu()">关于</a></li>
+                <li><a href="project.html" onclick="toggleMenu()" class="active">项目</a></li>
+                <li><a href="blog.html" onclick="toggleMenu()">文章</a></li>
             </div>
         </div>
     </nav>
 
-    <section id="contacts">
-
+    <section class="page project-detail-page">
+        <a href="project.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> 返回</a>
+        <article id="project-content" class="project-content"></article>
     </section>
 
     <footer>
@@ -59,5 +56,6 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="scripts/projectLoader.js"></script>
 </body>
 </html>

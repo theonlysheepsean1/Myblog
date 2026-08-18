@@ -1,8 +1,9 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>MyMP3 - theonlysheepsean</title>
+    <title>博客 - theonlysheepsean</title>
     <link rel="icon" href="assets/profile-pic.webp" type="image/x-icon" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -18,11 +19,9 @@
         </div>
         <div>
             <ul class="nav-links">
-                <li><a href="about.html">🫧About</a></li>
-                <li><a href="blog.html">💡Blog</a></li>
-                <li><a href="project.html">📝Projects</a></li>
-                <li><a href="myMp3.html">🎶MyMP3</a></li>
-                <li><a href="contacts.html">📲Contacts</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="project.html">项目</a></li>
+                <li><a href="blog.html" class="active">文章</a></li>
             </ul>
         </div>
     </nav>
@@ -40,34 +39,24 @@
                 <span></span>
             </div>
             <div class="menu-links">
-                <li><a href="about.html" onclick="toggleMenu()">🫧About</a></li>
-                <li><a href="blog.html" onclick="toggleMenu()">💡Blog</a></li>
-                <li><a href="project.html" onclick="toggleMenu()">📝Projects</a></li>
-                <li><a href="myMp3.html" onclick="toggleMenu()">🎶MyMP3</a></li>
-                <li><a href="contacts.html" onclick="toggleMenu()">📲Contacts</a></li>
+                <li><a href="about.html" onclick="toggleMenu()">关于</a></li>
+                <li><a href="project.html" onclick="toggleMenu()">项目</a></li>
+                <li><a href="blog.html" onclick="toggleMenu()" class="active">文章</a></li>
             </div>
         </div>
     </nav>
 
-    <section id="musics">
-        <img src="assets/musicback1.webp" alt="封面图" class="music-img">
-        <div class="player-container">
-          <h2 id="title">晴天</h2>
-          <audio id="audio" src="audio/1.mp3"></audio>
-          <div class="controls">
-            <button onclick="prevSong()">⏮️</button>
-            <button onclick="togglePlay()">▶️</button>
-            <button onclick="nextSong()">⏭️</button>
-          </div>
-        </div>
-      </section>
-      
+    <section class="page post-page">
+        <a href="blog.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> 返回</a>
+        <article id="post-content" class="post-content"></article>
+    </section>
 
     <footer>
         <p>Copyright &#169; 2025-present theonlysheepsean All Rights Reserved</p>
     </footer>
 
     <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="scripts/markdownLoader.js"></script>
 </body>
 </html>
-

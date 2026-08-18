@@ -39,7 +39,7 @@ function toggleMenu() {
   // 页面加载动画（可选）
   window.addEventListener("load", () => {
     const welcomeText = document.querySelector(".section__text");
-    welcomeText.classList.add("fade-in");
+    if (welcomeText) welcomeText.classList.add("fade-in");
   });
 
   //music
@@ -88,11 +88,54 @@ function loadSong(i) {
     playBtn.textContent = "⏸️"; // 播放状态
   }
   
-  // 当播放结束时，图标切回 ▶️
-  audio.addEventListener("ended", () => {
-    playBtn.textContent = "▶️";
-  });
-  
-  loadSong(index); // 页面加载时调用
+  // 当播放结束时，图标切回 ▶️（仅在 MyMP3 页面存在这些元素）
+  if (audio && title && playBtn) {
+    audio.addEventListener("ended", () => {
+      playBtn.textContent = "▶️";
+    });
+    loadSong(index); // 页面加载时调用
+  }
+
+// 博客页标题打字机效果（循环：打字 → 停留 → 删除 → 重打）
+const blogTitleEl = document.getElementById("blog-title");
+if (blogTitleEl) {
+  const text = "blog";
+  const typeSpeed = 260;     // 打字速度（毫秒/字）
+  const deleteSpeed = 130;   // 删除速度（毫秒/字）
+  const holdTime = 2200;     // 打完停留时长
+  const gapTime = 600;       // 删空后停顿时长
+
+  let i = 0;
+  let deleting = false;
+
+  function render() {
+    blogTitleEl.innerHTML = text.slice(0, i) + '<span class="type-cursor">|</span>';
+  }
+
+  function tick() {
+    if (!deleting) {
+      i++;
+      render();
+      if (i === text.length) {
+        deleting = true;
+        setTimeout(tick, holdTime);
+        return;
+      }
+      setTimeout(tick, typeSpeed);
+    } else {
+      i--;
+      render();
+      if (i === 0) {
+        deleting = false;
+        setTimeout(tick, gapTime);
+        return;
+      }
+      setTimeout(tick, deleteSpeed);
+    }
+  }
+
+  render();
+  setTimeout(tick, 500);
+}
   
   

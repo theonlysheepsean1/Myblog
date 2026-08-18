@@ -19,11 +19,9 @@
         </div>
         <div>
             <ul class="nav-links">
-                <li><a href="about.html">🫧About</a></li>
-                <li><a href="blog.html">💡Blog</a></li>
-                <li><a href="project.html">📝Projects</a></li>
-                <li><a href="myMp3.html">🎶MyMP3</a></li>
-                <li><a href="contacts.html">📲Contacts</a></li>
+                <li><a href="about.html" class="active">关于</a></li>
+                <li><a href="project.html">项目</a></li>
+                <li><a href="blog.html">文章</a></li>
             </ul>
         </div>
     </nav>
@@ -41,83 +39,71 @@
                 <span></span>
             </div>
             <div class="menu-links">
-                <li><a href="about.html" onclick="toggleMenu()">🫧About</a></li>
-                <li><a href="blog.html" onclick="toggleMenu()">💡Blog</a></li>
-                <li><a href="project.html" onclick="toggleMenu()">📝Projects</a></li>
-                <li><a href="myMp3.html" onclick="toggleMenu()">🎶MyMP3</a></li>
-                <li><a href="contacts.html" onclick="toggleMenu()">📲Contacts</a></li>
+                <li><a href="about.html" onclick="toggleMenu()" class="active">关于</a></li>
+                <li><a href="project.html" onclick="toggleMenu()">项目</a></li>
+                <li><a href="blog.html" onclick="toggleMenu()">文章</a></li>
             </div>
         </div>
     </nav>
 
-    <section class="about-layout">
-        <div class="top-banner">
-            🪄“站在巨人的肩膀上看世界”
-        </div>
-        <div class="bottom-content">
-          <div class="left-wide">我是左边的宽块</div>
-          <div class="right-narrow">我是右边的窄块</div>
+    <section class="page about-page">
+        <div class="page-hero">
+            <h1 class="title">About Me</h1>
+            <p class="page-subtitle">“站在巨人的肩膀上看世界”</p>
         </div>
 
-        <section class="tech-slider-wrapper">
-            <p>技术栈</p>
+        <div class="about-profile">
+            <div class="about-pic-wrap">
+                <img src="assets/about-pic.jpg" alt="theonlysheepsean" class="about-pic" loading="lazy"/>
+            </div>
+            <div class="about-intro">
+                <h2>theonlysheepsean</h2>
+                <p class="about-role">Developer&Engineer· Undergraduate @ ZSTU</p>
+                <p class="about-desc">
+                    I am a passionate developer with a strong foundation in both software and hardware technologies.
+                    With a keen eye for design and a commitment to creating incredible things.
+                </p>
+                <div class="about-actions">
+                    <a href="https://github.com/theonlysheepsean1" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-cards">
+            <div class="info-card">
+                <img src="assets/education.webp" alt="Education" class="icon" loading="lazy"/>
+                <h3>Education</h3>
+                <p>Undergraduate of ZSTU</p>
+            </div>
+            <div class="info-card">
+                <img src="assets/experience.webp" alt="Experience" class="icon" loading="lazy"/>
+                <h3>Experience</h3>
+                <p>coding - developping - vibe-coding(recently)</p>
+            </div>
+            <div class="info-card">
+                <img src="assets/checkmark.webp" alt="Skills" class="icon" loading="lazy"/>
+                <h3>Tech Stack</h3>
+                <p>C · C++ · CSS · HTML · JavaScript · Python · SolidWorks · PCB</p>
+            </div>
+        </div>
+
+        <div class="tech-slider-wrapper">
             <div class="tech-slider-track">
-              <div class="spacer"></div>
-          
-              <div class="tech-icon"><img src="/assets/icon/c++.webp" alt="JS"></div>
-              <div class="tech-icon"><img src="/assets/icon/css.webp" alt="TS"></div>
-              <div class="tech-icon"><img src="/assets/icon/html.webp" alt="Tailwind"></div>
-              <div class="tech-icon"><img src="/assets/icon/JavaScript.webp" alt="React"></div>
-              <div class="tech-icon"><img src="/assets/icon/Python.webp" alt="HTML"></div>
-          
-              <!-- 再复制一轮实现无限循环 -->
-              <div class="tech-icon"><img src="/assets/icon/c++.webp" alt="JS"></div>
-              <div class="tech-icon"><img src="/assets/icon/css.webp" alt="TS"></div>
-              <div class="tech-icon"><img src="/assets/icon/html.webp" alt="Tailwind"></div>
-              <div class="tech-icon"><img src="/assets/icon/JavaScript.webp" alt="React"></div>
-              <div class="tech-icon"><img src="/assets/icon/Python.webp" alt="HTML"></div>
-          
-              <div class="spacer"></div>
-            </div>
-          </section>
-          
-          
-          
-          
-    </section>
-      
-
-    <!-- <section id="about">
-        <p class="section__text__p1">Get To Know More</p>
-        <h1 class="title">About Me</h1>
-        <div class="section-container">
-            <div class="section__pic-container">
-                <img src="/assets/about-pic.webp" alt="Profile picture" class="about-pic"loading="lazy"/>
-            </div>
-            <div class="about-details-container">
-                <div class="about-containers">
-                    <div class="details-container">
-                        <img src="/assets/experience.webp" alt="Experience icon" class="icon"loading="lazy"/>
-                        <h3>Experience</h3>
-                        <p>2 years of experience as a web developer</p >
-                    </div>
-                    <div class="details-container">
-                        <img src="/assets/education.webp" alt="Education icon" class="icon"loading="lazy"/>
-                        <h3>Education</h3>
-                        <p>undergraduate of ZSTU</p>
-                    </div>
-                </div>
-                <div class="text-container">
-                    <p>
-                        I am a passionate web developer with a strong foundation in both front-end and back-end technologies. 
-                        With a keen eye for design and a commitment to creating user-friendly and efficient web applications, 
-                        I strive to deliver high-quality solutions.
-                    </p>
-                </div>
+                <div class="spacer"></div>
+                <div class="tech-icon"><img src="/assets/icon/c++.webp" alt="C++"></div>
+                <div class="tech-icon"><img src="/assets/icon/css.webp" alt="CSS"></div>
+                <div class="tech-icon"><img src="/assets/icon/html.webp" alt="HTML"></div>
+                <div class="tech-icon"><img src="/assets/icon/JavaScript.webp" alt="JavaScript"></div>
+                <div class="tech-icon"><img src="/assets/icon/Python.webp" alt="Python"></div>
+                <div class="tech-icon"><img src="/assets/icon/c++.webp" alt="C++"></div>
+                <div class="tech-icon"><img src="/assets/icon/css.webp" alt="CSS"></div>
+                <div class="tech-icon"><img src="/assets/icon/html.webp" alt="HTML"></div>
+                <div class="tech-icon"><img src="/assets/icon/JavaScript.webp" alt="JavaScript"></div>
+                <div class="tech-icon"><img src="/assets/icon/Python.webp" alt="Python"></div>
+                <div class="spacer"></div>
             </div>
         </div>
-        <img src="/assets/arrow.webp" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'"loading="lazy"/>
-    </section> -->
+    </section>
 
     <footer>
         <p>Copyright &#169; 2025-present theonlysheepsean All Rights Reserved</p>

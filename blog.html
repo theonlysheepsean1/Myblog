@@ -6,6 +6,7 @@
     <title>Blog - theonlysheepsean</title>
     <link rel="icon" href="assets/profile-pic.webp" type="image/x-icon" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="mediaqueries.css">
 </head>
@@ -19,11 +20,9 @@
         </div>
         <div>
             <ul class="nav-links">
-                <li><a href="about.html">🫧About</a></li>
-                <li><a href="blog.html">💡Blog</a></li>
-                <li><a href="project.html">📝Projects</a></li>
-                <li><a href="myMp3.html">🎶MyMP3</a></li>
-                <li><a href="contacts.html">📲Contacts</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="project.html">项目</a></li>
+                <li><a href="blog.html" class="active">文章</a></li>
             </ul>
         </div>
     </nav>
@@ -41,35 +40,33 @@
                 <span></span>
             </div>
             <div class="menu-links">
-                <li><a href="about.html" onclick="toggleMenu()">🫧About</a></li>
-                <li><a href="blog.html" onclick="toggleMenu()">💡Blog</a></li>
-                <li><a href="project.html" onclick="toggleMenu()">📝Projects</a></li>
-                <li><a href="myMp3.html" onclick="toggleMenu()">🎶MyMP3</a></li>
-                <li><a href="contacts.html" onclick="toggleMenu()">📲Contacts</a></li>
+                <li><a href="about.html" onclick="toggleMenu()">关于</a></li>
+                <li><a href="project.html" onclick="toggleMenu()">项目</a></li>
+                <li><a href="blog.html" onclick="toggleMenu()" class="active">文章</a></li>
             </div>
         </div>
     </nav>
 
-    
-    <section id="Blog" class="section__container">
-        <h1 class="title">✨ 近期更新</h1>
-        <div class="blog-grid" id="blog-container"></div>
-      </section>
-      
-      <!-- 分类栏 -->
-      <aside class="blog-sidebar">
-        <h2>📝 文章分类</h2>
-        <div class="tag-group">
-          <button class="tag-blue">面经分享</button>
-          <button class="tag-green">学习笔记</button>
-          <button class="tag-orange">随想杂文</button>
+    <section class="page blog-page">
+        <div class="page-hero">
+            <h1 class="title" id="blog-title"></h1>
+            <p class="page-subtitle">一些学习记录与碎碎念</p>
         </div>
-        <blockquote class="quote-card">
-          “试问卷帘人，知道海棠常依旧。”
-          <br>——《如梦令》
-        </blockquote>
-      </aside>
-      
+
+        <div class="blog-layout">
+            <div class="blog-main">
+                <div class="blog-grid" id="blog-container"></div>
+            </div>
+            <aside class="blog-sidebar">
+                <h2>文章分类</h2>
+                <div class="tag-group">
+                    <button class="tag-blue">面经分享</button>
+                    <button class="tag-green">学习笔记</button>
+                    <button class="tag-orange">随想杂文</button>
+                </div>
+            </aside>
+        </div>
+    </section>
 
     <footer>
         <p>Copyright &#169; 2025-present theonlysheepsean All Rights Reserved</p>
@@ -78,6 +75,5 @@
     <script src="script.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script src="scripts/markdownLoader.js"></script>
-
 </body>
 </html>

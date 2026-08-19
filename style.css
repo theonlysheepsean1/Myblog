@@ -68,7 +68,8 @@ body.fade-in {
 }
   
 html {
-    scroll-behavior: smooth; 
+    scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 p {
@@ -144,6 +145,7 @@ a, .btn {
   
 .section__pic-container img {
     width: 300px;                  /* 调节图片宽度 */
+    max-width: 100%;               /* 小屏下不超过容器宽度，避免溢出 */
     height: auto;                  /* 高度自动保持比例 */
     object-fit: contain;           /* 保持图片完整不变形 */
     opacity: 0;

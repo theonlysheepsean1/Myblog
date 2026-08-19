@@ -375,9 +375,10 @@ a:hover {
     width: 150px; /*宽度*/
     max-height: 0; /*高度*/
     overflow: hidden; /*溢出*/
-    transition: all 0.3 ease-in-out;
+    transition: all 0.3s ease-in-out;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    opacity: 0;             /* 关闭时隐藏，避免边框/阴影残留成横线 */
+    visibility: hidden;
 }
 
 .menu-links a{
@@ -398,6 +399,8 @@ a:hover {
 
 .menu-links.open { /*打开菜单*/
     max-height: 400px; /*高度*/
+    opacity: 1;
+    visibility: visible;
 }
 
 .hamburger-icon.open span:first-child { /*打开菜单*/
@@ -1123,10 +1126,13 @@ nav {
 
 .menu-links {
     background-color: #fff;
-    border: 1px solid var(--line);
     border-radius: 14px;
+    transition: max-height 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.menu-links.open {
+    border: 1px solid var(--line);
     box-shadow: var(--shadow);
-    transition: max-height 0.3s ease, box-shadow 0.3s ease;
 }
 
 .menu-links a {

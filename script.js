@@ -17,17 +17,6 @@ if (welcomeBtn) {
   });
 }
 
-// 可选：汉堡菜单（如果使用了移动端导航）
-const hamburger = document.querySelector(".hamburger-icon");
-const menuLinks = document.querySelector(".menu-links");
-
-if (hamburger && menuLinks) {
-  hamburger.addEventListener("click", () => {
-    hamburger.classList.toggle("open");
-    menuLinks.classList.toggle("open");
-  });
-}
-
 // 菜单栏汉堡点击切换
 function toggleMenu() {
     const menu = document.querySelector(".menu-links");

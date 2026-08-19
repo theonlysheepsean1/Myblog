@@ -1324,7 +1324,7 @@ nav {
         gap: 1rem;
     }
     .blog-sidebar {
-        flex: 0 0 84px;
+        flex: 0 0 96px;
         min-width: 0;
         position: sticky;
         top: 80px;

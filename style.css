@@ -894,6 +894,19 @@ h1, h2, h3 {
     font-size: 1.1rem;
 }
 
+/* 两个 section 并排显示（设计与竞赛） */
+.projects-section-row {
+    margin-top: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    align-items: start;
+}
+
+.projects-section-row .projects-section {
+    margin-top: 0;
+}
+
 /* ---------- 项目详情页 ---------- */
 a.project-card {
     text-decoration: none;
@@ -978,6 +991,40 @@ a.project-card {
 }
 
 .video-item figcaption {
+    padding: 0.9rem 1.1rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+/* 单列展示：让图片占满整行、显示更大（如 SolidWorks 建模截图） */
+.image-grid-stack {
+    grid-template-columns: 1fr;
+}
+
+.image-item {
+    margin: 0;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.image-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: var(--line);
+}
+
+.image-item figcaption {
     padding: 0.9rem 1.1rem;
     font-size: 0.95rem;
     font-weight: 600;

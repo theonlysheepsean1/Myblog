@@ -1,0 +1,5 @@
+/about.html           /                           302
+/blog.html            /index.html?view=learning   302
+/project.html         /index.html?view=projects   302
+/post.html            /index.html                 200
+/project-detail.html  /index.html                 200

@@ -1,10 +1,7 @@
-// ============================================================
-// 项目详情数据 + 渲染逻辑
-// 详情页通过 URL 参数 ?id=xxx 定位项目，例如 project-detail.html?id=stm32-hw1
-// ============================================================
-
+// 新项目设 done: false，完成后改为 true。date 为项目时间或收录时间。
 const projectData = {
   "stm32-hw1": {
+    done: true, date: "2025.07 – 2026.01",
     title: "STM32 基础外设",
     desc: "GPIO 入门实验：LED 流水灯、按键输出控制蜂鸣器、以及 USART 串口收发，掌握 STM32 最基础的输入、输出与串口通信。",
     tags: ["GPIO", "LED", "蜂鸣器", "USART"],
@@ -23,6 +20,7 @@ const projectData = {
   },
 
   "stm32-hw2": {
+    done: true, date: "2025.07 – 2026.01",
     title: "STM32 中断与定时器",
     desc: "中断与定时器专题：外部中断（EXTI）、定时器中断、PWM 输出与输入捕获，理解中断机制以及定时器在测量与输出上的应用。",
     tags: ["EXTI", "定时器", "PWM", "输入捕获"],
@@ -42,6 +40,7 @@ const projectData = {
   },
 
   "stm32-hw3": {
+    done: true, date: "2025.07 – 2026.01",
     title: "STM32 显示与数据采集",
     desc: "显示与模拟外设：TFTLCD 彩屏显示、ADC 模数转换、DAC 数模转换与 DMA 传输，打通「采集 → 处理 → 显示」的完整链路。",
     tags: ["TFTLCD", "ADC", "DAC", "DMA"],
@@ -60,6 +59,7 @@ const projectData = {
   },
 
   "stm32-hw4": {
+    done: true, date: "2025.07 – 2026.01",
     title: "STM32 通信协议",
     desc: "常用串行总线：I2C、SPI 以及红外遥控解码，掌握不同通信协议的外设读写与协议解析，熟悉时序与寄存器操作。",
     tags: ["I2C", "SPI", "红外遥控"],
@@ -76,6 +76,7 @@ const projectData = {
   },
 
   "stm32-hw5": {
+    done: true, date: "2025.07 – 2026.01",
     title: "STM32 传感器应用",
     desc: "传感器与图形显示：读取 MPU6050 三轴加速度/陀螺仪数据，并在 TFTLCD 上完成汉字字库显示，综合传感器与显示外设。",
     tags: ["MPU6050", "加速度计", "汉字显示", "TFTLCD"],
@@ -91,6 +92,7 @@ const projectData = {
   },
 
   "stm32-brushless": {
+    done: true, date: "2025.07 – 2026.01",
     title: "无刷电机驱动",
     desc: "使用 STM32 定时器输出 PWM 驱动无刷电机（BLDC），配合电子换相逻辑控制转速，实现电机的平稳起转与调速。",
     tags: ["STM32", "BLDC", "PWM", "定时器"],
@@ -105,6 +107,7 @@ const projectData = {
   },
 
   "51-car": {
+    done: true, date: "收录于 2026.08.18",
     title: "红外寻迹小车",
     desc: "基于 51 单片机的红外寻迹小车：左右两路红外传感器检测黑线，配合 L298N 电机驱动与 PWM 调速自动纠偏，沿轨迹循迹行驶。",
     tags: ["51单片机", "红外寻迹", "L298N", "PWM"],
@@ -120,6 +123,7 @@ const projectData = {
   },
 
   "oled-display": {
+    done: true, date: "收录于 2026.08.18",
     title: "OLED 汉字显示",
     desc: "驱动 OLED 屏幕显示汉字：通过 I2C 控制 SSD1306 控制器，结合字库取模把汉字转成点阵数据，在屏幕上显示中文内容。",
     tags: ["OLED", "I2C", "SSD1306", "汉字显示"],
@@ -135,6 +139,7 @@ const projectData = {
   },
 
   "pid-sailboard": {
+    done: true, date: "收录于 2026.08.18",
     title: "PID 算法控制帆板",
     desc: "基于 PID 控制算法对帆板进行姿态控制：实时采集角度反馈，经过比例-积分-微分运算输出 PWM 驱动执行机构，使帆板稳定在目标状态。",
     tags: ["PID", "控制算法", "传感器", "PWM"],
@@ -150,6 +155,7 @@ const projectData = {
   },
 
   "51-hw1": {
+    done: true, date: "2025.05 – 07",
     title: "51 单片机基础 I/O",
     desc: "入门练习：LED 闪烁、8 位流水灯、循环移位灯、按键控制 LED 与蜂鸣器发声，熟悉 51 的位操作与软件延时。",
     tags: ["51单片机", "LED", "按键", "蜂鸣器"],
@@ -169,6 +175,7 @@ const projectData = {
   },
 
   "51-hw2": {
+    done: true, date: "2025.05 – 07",
     title: "51 单片机定时器与中断",
     desc: "定时器/计数器与中断：使用 Timer0 / Timer1 产生定时与计数，驱动 LED 与蜂鸣器，理解中断优先级与溢出标志。",
     tags: ["51单片机", "定时器", "中断"],
@@ -186,6 +193,7 @@ const projectData = {
   },
 
   "51-hw3": {
+    done: true, date: "2025.05 – 07",
     title: "51 单片机串口通信",
     desc: "串口专题：SBUF 数据收发、串口调试助手联调、频率测量与方波产生，掌握 51 的串行通信与定时器测频。",
     tags: ["51单片机", "串口", "频率测量", "方波"],
@@ -202,6 +210,7 @@ const projectData = {
   },
 
   "51-hw4": {
+    done: true, date: "2025.05 – 07",
     title: "51 单片机 LCD1602 显示",
     desc: "LCD1602 液晶显示：驱动 1602 显示字符，配合按键交互与 LED 状态展示，掌握并口液晶的时序控制与字符显示。",
     tags: ["51单片机", "LCD1602", "按键"],
@@ -217,6 +226,7 @@ const projectData = {
   },
 
   "51-hw5": {
+    done: true, date: "2025.05 – 07",
     title: "51 单片机 I2C / SPI 总线",
     desc: "串行总线与应用：I2C 读写 AT24C02 EEPROM、单总线读取 DS18B20 温度、SPI 操作 X5045，掌握三大常用总线协议。",
     tags: ["51单片机", "I2C", "SPI", "DS18B20", "AT24C02"],
@@ -235,6 +245,7 @@ const projectData = {
   },
 
   "51-hw6": {
+    done: true, date: "2025.05 – 07",
     title: "51 单片机综合应用",
     desc: "综合外设：ADC0832 模数转换、DAC0832 数模转换、红外遥控驱动继电器，以及 DS1302 实时时钟在 LCD 上的时间显示。",
     tags: ["51单片机", "ADC", "DAC", "红外", "DS1302"],
@@ -253,6 +264,7 @@ const projectData = {
   },
 
   "solidworks-modeling": {
+    done: true, date: "收录于 2026.08.22",
     title: "SolidWorks 建模设计实践",
     desc: "使用 SolidWorks 完成三维建模与设计实践：从零件草图、实体建模到装配体设计，并对龙门架结构进行实体建模与运动仿真。",
     tags: ["SolidWorks", "三维建模", "零件设计", "装配体", "龙门架"],
@@ -274,6 +286,7 @@ const projectData = {
   },
 
   "diansai": {
+    done: true, date: "收录于 2026.08.22",
     title: "电子设计竞赛（电赛）",
     desc: "参加电子设计竞赛（校赛、省赛）的参赛经历：围绕赛题完成硬件电路设计、嵌入式程序编写与系统联调，最终完成作品并参赛。",
     tags: ["电子设计竞赛", "校赛", "省赛", "硬件设计", "嵌入式"],
@@ -289,85 +302,3 @@ const projectData = {
     ]
   }
 };
-
-// ============================================================
-// 渲染详情页
-// ============================================================
-(function renderProjectDetail() {
-  const container = document.getElementById("project-content");
-  if (!container) return; // 不在详情页时直接返回
-
-  const id = new URLSearchParams(window.location.search).get("id");
-  const p = projectData[id];
-
-  if (!p) {
-    container.innerHTML =
-      '<div class="page-hero">' +
-      '<h1 class="title">未找到该项目</h1>' +
-      '<p class="page-subtitle">链接可能有误，返回项目列表看看吧。</p>' +
-      "</div>";
-    return;
-  }
-
-  document.title = p.title + " - theonlysheepsean";
-
-  const tags = p.tags
-    .map((t) => "<span>" + t + "</span>")
-    .join("");
-
-  let videosHtml = "";
-  if (p.videos && p.videos.length) {
-    const items = p.videos
-      .map(
-        (v) =>
-          '<figure class="video-item">' +
-          '<video controls preload="metadata" playsinline>' +
-          '<source src="' + encodeURI(v.src) + '" type="video/mp4">' +
-          "您的浏览器不支持视频播放" +
-          "</video>" +
-          "<figcaption>" + v.t + "</figcaption>" +
-          "</figure>"
-      )
-      .join("");
-    videosHtml =
-      '<section class="project-block">' +
-      '<h2 class="project-block-title"><i class="fa-solid fa-clapperboard"></i> 视频演示</h2>' +
-      '<div class="video-grid">' + items + "</div>" +
-      "</section>";
-  }
-
-  let imagesHtml = "";
-  if (p.images && p.images.length) {
-    const items = p.images
-      .map(
-        (img) =>
-          '<figure class="image-item">' +
-          '<img src="' + encodeURI(img.src) + '" alt="' + img.t + '" loading="lazy">' +
-          "<figcaption>" + img.t + "</figcaption>" +
-          "</figure>"
-      )
-      .join("");
-    imagesHtml =
-      '<section class="project-block">' +
-      '<h2 class="project-block-title"><i class="fa-solid fa-images"></i> 图片展示</h2>' +
-      '<div class="image-grid' + (p.imageStack ? " image-grid-stack" : "") + '">' + items + "</div>" +
-      "</section>";
-  }
-
-  const knowledgeItems = p.knowledge
-    .map((k) => "<li>" + k + "</li>")
-    .join("");
-
-  container.innerHTML =
-    '<div class="page-hero project-detail-hero">' +
-    '<h1 class="title">' + p.title + "</h1>" +
-    '<p class="page-subtitle">' + p.desc + "</p>" +
-    '<div class="project-tags project-detail-tags">' + tags + "</div>" +
-    "</div>" +
-    imagesHtml +
-    videosHtml +
-    '<section class="project-block">' +
-    '<h2 class="project-block-title"><i class="fa-solid fa-lightbulb"></i> 重点知识</h2>' +
-    '<ul class="knowledge-list">' + knowledgeItems + "</ul>" +
-    "</section>";
-})();

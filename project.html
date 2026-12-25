@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Projects - theonlysheepsean</title>
+    <link rel="icon" href="assets/profile-pic.webp" type="image/x-icon" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+</head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/profile-pic.webp" alt="logo" class="logo-img">
+                theonlysheepsean
+            </a>
+        </div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="about.html">关于</a></li>
+                <li><a href="project.html" class="active">项目</a></li>
+                <li><a href="blog.html">文章</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">
+            <a href="index.html">
+            <img src="assets/profile-pic.webp" alt="logo" class="logo-img">
+            theonlysheepsean
+            </a>
+        </div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="about.html" onclick="toggleMenu()">关于</a></li>
+                <li><a href="project.html" onclick="toggleMenu()" class="active">项目</a></li>
+                <li><a href="blog.html" onclick="toggleMenu()">文章</a></li>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page projects-page">
+        <div class="page-hero">
+            <h1 class="title">My Projects</h1>
+            <p class="page-subtitle">基于 51单片机、stm32、TI MCU的一些项目实践</p>
+        </div>
+
+        <div class="projects-section">
+            <h2 class="projects-section-title"><i class="fa-solid fa-car"></i> 综合实践</h2>
+            <div class="projects-grid">
+                <a class="project-card" href="project-detail.html?id=51-car">
+                    <img src="assets/projects/51-car.jpg" alt="红外寻迹小车" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>红外寻迹小车</h3>
+                        <p>基于 51 单片机的红外寻迹小车：左右两路红外传感器检测黑线，配合 L298N 电机驱动与 PWM 调速自动纠偏，沿轨迹循迹行驶。</p>
+                        <div class="project-tags">
+                            <span>51单片机</span><span>红外寻迹</span><span>L298N</span><span>PWM</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=oled-display">
+                    <img src="assets/projects/oled-display.jpg" alt="OLED 汉字显示" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>OLED 汉字显示</h3>
+                        <p>驱动 OLED 屏幕显示汉字：通过 I2C 控制 SSD1306 控制器，结合字库取模把汉字转成点阵数据，在屏幕上显示中文内容。</p>
+                        <div class="project-tags">
+                            <span>OLED</span><span>I2C</span><span>SSD1306</span><span>汉字显示</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=pid-sailboard">
+                    <img src="assets/projects/pid-sailboard.jpg" alt="PID 算法控制帆板" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>PID 算法控制帆板</h3>
+                        <p>基于 PID 控制算法对帆板进行姿态控制：实时采集角度反馈，经过比例-积分-微分运算输出 PWM 驱动执行机构，使帆板稳定在目标状态。</p>
+                        <div class="project-tags">
+                            <span>PID</span><span>控制算法</span><span>传感器</span><span>PWM</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="projects-section-row">
+            <div class="projects-section">
+                <h2 class="projects-section-title"><i class="fa-solid fa-drafting-compass"></i> SolidWorks 建模实践</h2>
+                <div class="projects-grid">
+                    <a class="project-card" href="project-detail.html?id=solidworks-modeling">
+                        <img src="assets/projects/solidworks-modeling-1.png" alt="SolidWorks 建模设计实践" loading="lazy"/>
+                        <div class="project-body">
+                            <h3>SolidWorks 建模设计实践</h3>
+                            <p>使用 SolidWorks 完成零件建模、装配体设计与工程图出图，并对龙门架结构进行实体建模与运动仿真。</p>
+                            <div class="project-tags">
+                                <span>SolidWorks</span><span>三维建模</span><span>装配体</span><span>龙门架</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="projects-section">
+                <h2 class="projects-section-title"><i class="fa-solid fa-trophy"></i> 学科竞赛</h2>
+                <div class="projects-grid">
+                    <a class="project-card" href="project-detail.html?id=diansai">
+                        <img src="assets/projects/diansai-school.jpg" alt="电子设计竞赛" loading="lazy"/>
+                        <div class="project-body">
+                            <h3>电子设计竞赛（电赛）</h3>
+                            <p>参加电子设计竞赛校赛与省赛：围绕赛题完成硬件电路设计、嵌入式编程与系统联调。</p>
+                            <div class="project-tags">
+                                <span>电子设计竞赛</span><span>校赛</span><span>省赛</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="projects-section">
+            <h2 class="projects-section-title"><i class="fa-solid fa-microchip"></i> STM32 项目（2025-7~2026-1）</h2>
+            <div class="projects-grid">
+
+                <a class="project-card" href="project-detail.html?id=stm32-hw1">
+                    <img src="assets/projects/stm32-hw1.jpg" alt="STM32 基础外设" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>1. STM32 基础外设</h3>
+                        <p>GPIO 入门实验：LED 流水灯、按键输出控制蜂鸣器、以及 USART 串口收发，掌握 STM32 最基础的输入、输出与串口通信。</p>
+                        <div class="project-tags">
+                            <span>GPIO</span><span>LED</span><span>蜂鸣器</span><span>USART</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=stm32-hw2">
+                    <img src="assets/projects/stm32-hw2.jpg" alt="STM32 中断与定时器" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>2. STM32 中断与定时器</h3>
+                        <p>中断与定时器专题：外部中断（EXTI）、定时器中断、PWM 输出与输入捕获，理解中断机制以及定时器在测量与输出上的应用。</p>
+                        <div class="project-tags">
+                            <span>EXTI</span><span>定时器</span><span>PWM</span><span>输入捕获</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=stm32-hw3">
+                    <img src="assets/projects/stm32-hw3.jpg" alt="STM32 显示与数据采集" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>3. STM32 显示与数据采集</h3>
+                        <p>显示与模拟外设：TFTLCD 彩屏显示、ADC 模数转换、DAC 数模转换与 DMA 传输，打通「采集 → 处理 → 显示」的完整链路。</p>
+                        <div class="project-tags">
+                            <span>TFTLCD</span><span>ADC</span><span>DAC</span><span>DMA</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=stm32-hw4">
+                    <img src="assets/projects/stm32-hw4.jpg" alt="STM32 通信协议" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>4. STM32 通信协议</h3>
+                        <p>常用串行总线：I2C、SPI 以及红外遥控解码，掌握不同通信协议的外设读写与协议解析，熟悉时序与寄存器操作。</p>
+                        <div class="project-tags">
+                            <span>I2C</span><span>SPI</span><span>红外遥控</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=stm32-hw5">
+                    <img src="assets/projects/stm32-hw5.jpg" alt="STM32 传感器应用" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>5. STM32 传感器应用</h3>
+                        <p>传感器与图形显示：读取 MPU6050 三轴加速度/陀螺仪数据，并在 TFTLCD 上完成汉字字库显示，综合传感器与显示外设。</p>
+                        <div class="project-tags">
+                            <span>MPU6050</span><span>加速度计</span><span>汉字显示</span><span>TFTLCD</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=stm32-brushless">
+                    <img src="assets/projects/stm32-brushless.jpg" alt="无刷电机驱动" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>6. 无刷电机驱动</h3>
+                        <p>使用 STM32 定时器输出 PWM 驱动无刷电机（BLDC），配合电子换相逻辑控制转速，实现电机的平稳起转与调速。</p>
+                        <div class="project-tags">
+                            <span>STM32</span><span>BLDC</span><span>PWM</span><span>定时器</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="projects-section">
+            <h2 class="projects-section-title"><i class="fa-solid fa-gears"></i> 51 单片机项目（2025-5~2025-7）</h2>
+            <div class="projects-grid">
+
+                <a class="project-card" href="project-detail.html?id=51-hw1">
+                    <img src="assets/projects/51-hw1.jpg" alt="51 单片机基础 I/O" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>1. 51 单片机基础 I/O</h3>
+                        <p>入门练习：LED 闪烁、8 位流水灯、循环移位灯、按键控制 LED 与蜂鸣器发声，熟悉 51 的位操作与软件延时。</p>
+                        <div class="project-tags">
+                            <span>51单片机</span><span>LED</span><span>按键</span><span>蜂鸣器</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=51-hw2">
+                    <img src="assets/projects/51-hw2.jpg" alt="51 单片机定时器与中断" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>2. 51 单片机定时器与中断</h3>
+                        <p>定时器/计数器与中断：使用 Timer0 / Timer1 产生定时与计数，驱动 LED 与蜂鸣器，理解中断优先级与溢出标志。</p>
+                        <div class="project-tags">
+                            <span>51单片机</span><span>定时器</span><span>中断</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=51-hw3">
+                    <img src="assets/projects/51-hw3.jpg" alt="51 单片机串口通信" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>3. 51 单片机串口通信</h3>
+                        <p>串口专题：SBUF 数据收发、串口调试助手联调、频率测量与方波产生，掌握 51 的串行通信与定时器测频。</p>
+                        <div class="project-tags">
+                            <span>51单片机</span><span>串口</span><span>频率测量</span><span>方波</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=51-hw4">
+                    <img src="assets/projects/51-hw4.jpg" alt="51 单片机 LCD1602 显示" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>4. 51 单片机 LCD1602 显示</h3>
+                        <p>LCD1602 液晶显示：驱动 1602 显示字符，配合按键交互与 LED 状态展示，掌握并口液晶的时序控制与字符显示。</p>
+                        <div class="project-tags">
+                            <span>51单片机</span><span>LCD1602</span><span>按键</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=51-hw5">
+                    <img src="assets/projects/51-hw5.jpg" alt="51 单片机 I2C/SPI 总线" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>5. 51 单片机 I2C / SPI 总线</h3>
+                        <p>串行总线与应用：I2C 读写 AT24C02 EEPROM、单总线读取 DS18B20 温度、SPI 操作 X5045，掌握三大常用总线协议。</p>
+                        <div class="project-tags">
+                            <span>51单片机</span><span>I2C</span><span>SPI</span><span>DS18B20</span><span>AT24C02</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project-card" href="project-detail.html?id=51-hw6">
+                    <img src="assets/projects/51-hw6.jpg" alt="51 单片机综合应用" loading="lazy"/>
+                    <div class="project-body">
+                        <h3>6. 51 单片机综合应用</h3>
+                        <p>综合外设：ADC0832 模数转换、DAC0832 数模转换、红外遥控驱动继电器，以及 DS1302 实时时钟在 LCD 上的时间显示。</p>
+                        <div class="project-tags">
+                            <span>51单片机</span><span>ADC</span><span>DAC</span><span>红外</span><span>DS1302</span>
+                        </div>
+                    </div>
+                </a>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Copyright &#169; 2025-present theonlysheepsean All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

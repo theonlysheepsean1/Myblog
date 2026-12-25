@@ -250,43 +250,6 @@ const projectData = {
       "红外遥控 + 继电器：解码遥控指令，控制继电器的通断",
       "DS1302 实时时钟：读写时间寄存器，在 LCD 上显示年月日时分秒"
     ]
-  },
-
-  "solidworks-modeling": {
-    title: "SolidWorks 建模设计实践",
-    desc: "使用 SolidWorks 完成三维建模与设计实践：从零件草图、实体建模到装配体设计，并对龙门架结构进行实体建模与运动仿真。",
-    tags: ["SolidWorks", "三维建模", "零件设计", "装配体", "龙门架"],
-    imageStack: true,
-    images: [
-      { t: "建模设计实践 1", src: "assets/projects/solidworks-modeling-1.png" },
-      { t: "建模设计实践 2", src: "assets/projects/solidworks-modeling-2.png" }
-    ],
-    videos: [
-      { t: "龙门架建模演示", src: "assets/videos/solidworks-gantry.mp4" }
-    ],
-    knowledge: [
-      "草图绘制：基准面选择、草图约束与尺寸标注，为三维建模奠定基础",
-      "零件建模：拉伸、旋转、扫描、放样等特征工具生成三维实体",
-      "装配体设计：零件之间的配合关系（重合 / 平行 / 同心）与约束",
-      "龙门架结构：门式框架的立柱、横梁与连接件的实体建模",
-      "工程图出图：由三维模型生成二维工程图并完成尺寸标注"
-    ]
-  },
-
-  "diansai": {
-    title: "电子设计竞赛（电赛）",
-    desc: "参加电子设计竞赛（校赛、省赛）的参赛经历：围绕赛题完成硬件电路设计、嵌入式程序编写与系统联调，最终完成作品并参赛。",
-    tags: ["电子设计竞赛", "校赛", "省赛", "硬件设计", "嵌入式"],
-    images: [
-      { t: "校赛", src: "assets/projects/diansai-school.jpg" },
-      { t: "省赛", src: "assets/projects/diansai-province.jpg" }
-    ],
-    knowledge: [
-      "赛题分析：拆解赛题要求，确定系统方案与模块划分",
-      "硬件电路设计：电源、主控、传感器与驱动电路的设计与调试",
-      "嵌入式编程：主控程序的编写与各模块驱动的集成",
-      "系统联调：软硬件联合调试，解决信号干扰与稳定性问题"
-    ]
   }
 };
 
@@ -336,24 +299,6 @@ const projectData = {
       "</section>";
   }
 
-  let imagesHtml = "";
-  if (p.images && p.images.length) {
-    const items = p.images
-      .map(
-        (img) =>
-          '<figure class="image-item">' +
-          '<img src="' + encodeURI(img.src) + '" alt="' + img.t + '" loading="lazy">' +
-          "<figcaption>" + img.t + "</figcaption>" +
-          "</figure>"
-      )
-      .join("");
-    imagesHtml =
-      '<section class="project-block">' +
-      '<h2 class="project-block-title"><i class="fa-solid fa-images"></i> 图片展示</h2>' +
-      '<div class="image-grid' + (p.imageStack ? " image-grid-stack" : "") + '">' + items + "</div>" +
-      "</section>";
-  }
-
   const knowledgeItems = p.knowledge
     .map((k) => "<li>" + k + "</li>")
     .join("");
@@ -364,7 +309,6 @@ const projectData = {
     '<p class="page-subtitle">' + p.desc + "</p>" +
     '<div class="project-tags project-detail-tags">' + tags + "</div>" +
     "</div>" +
-    imagesHtml +
     videosHtml +
     '<section class="project-block">' +
     '<h2 class="project-block-title"><i class="fa-solid fa-lightbulb"></i> 重点知识</h2>' +
